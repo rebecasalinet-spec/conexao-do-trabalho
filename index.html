@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conexão do Trabalho</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin:0; font-family:'Poppins',sans-serif; background:#ffffff; color:#333; scroll-behavior:smooth; }
+
+    header {
+      background: linear-gradient(120deg,#0a3d91,#1e90ff);
+      color:#fff; text-align:center; padding:80px 20px;
+    }
+    header h1 { margin:0; font-size:42px; }
+    header p { margin-top:10px; opacity:0.9; }
+
+    .section { padding:60px 20px; max-width:1100px; margin:auto; }
+    .section h2 { color:#0a3d91; margin-bottom:15px; }
+    .section p { line-height:1.7; margin-bottom:15px; }
+
+    .grid {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:30px;
+      margin-top:30px;
+    }
+
+    .card {
+      background:#fff;
+      border-radius:18px;
+      overflow:hidden;
+      box-shadow:0 6px 20px rgba(0,0,0,0.1);
+      transition:.4s;
+      opacity:0;
+      transform:translateY(30px);
+      animation:fadeUp 0.8s forwards;
+    }
+
+    .card:nth-child(2){animation-delay:0.2s}
+    .card:nth-child(3){animation-delay:0.4s}
+    .card:nth-child(4){animation-delay:0.6s}
+    .card:nth-child(5){animation-delay:0.8s}
+    .card:nth-child(6){animation-delay:1s}
+
+    .card:hover { transform:translateY(-10px) scale(1.02); }
+
+    .card img { width:100%; height:200px; object-fit:cover; }
+
+    .content { padding:18px; }
+    .content h3 { margin:0 0 8px; color:#0a3d91; }
+
+    .btn {
+      margin-top:25px;
+      padding:12px 22px;
+      background:#1e90ff;
+      color:#fff;
+      border:none;
+      border-radius:10px;
+      cursor:pointer;
+      font-weight:600;
+    }
+
+    footer {
+      text-align:center;
+      padding:30px;
+      background:#f0f4ff;
+      font-size:14px;
+    }
+
+    @keyframes fadeUp {
+      to { opacity:1; transform:translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Conexão do Trabalho</h1>
+  <p>Um guia completo para entender o mundo profissional</p>
+</header>
+
+<div class="section">
+  <h2>O que é o Mundo do Trabalho?</h2>
+  <p>O mundo do trabalho é formado por todas as atividades profissionais que as pessoas realizam para garantir renda e contribuir com a sociedade. Ele envolve diversas áreas como saúde, educação, tecnologia, segurança e negócios. Ao longo dos anos, o trabalho evoluiu muito, saindo de atividades mais manuais para funções que exigem conhecimento, criatividade e uso de tecnologia.</p>
+
+  <p>Existem diferentes formas de trabalho, como o emprego formal (com carteira assinada), o trabalho informal e o trabalho autônomo. Cada tipo possui características próprias e exige responsabilidades diferentes. Entender esse cenário é essencial para fazer boas escolhas profissionais no futuro.</p>
+
+  <h2>Realidade Atual do Emprego</h2>
+  <p>Atualmente, o mercado de trabalho está cada vez mais exigente. As empresas procuram profissionais qualificados, com habilidades técnicas e também comportamentais, como comunicação, responsabilidade e trabalho em equipe.</p>
+
+  <p>A tecnologia tem grande impacto nesse cenário: algumas profissões estão desaparecendo, enquanto outras estão surgindo, principalmente na área digital. Além disso, o desemprego e a informalidade ainda são desafios importantes, o que reforça a importância de estudar e se atualizar constantemente.</p>
+
+  <button class="btn" onclick="compartilhar()">Compartilhar</button>
+</div>
+
+<div class="section">
+  <h2>Principais Profissões</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=800">
+      <div class="content">
+        <h3>Médico</h3>
+        <p>Cuida da saúde das pessoas, realizando diagnósticos, exames e tratamentos.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=800">
+      <div class="content">
+        <h3>Programador</h3>
+        <p>Desenvolve tecnologias como aplicativos e sistemas digitais.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=800">
+      <div class="content">
+        <h3>Engenheiro</h3>
+        <p>Projeta e constrói soluções para cidades, estruturas e tecnologias.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?q=80&w=800">
+      <div class="content">
+        <h3>Professor</h3>
+        <p>Responsável por ensinar e formar cidadãos para o futuro.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=800">
+      <div class="content">
+        <h3>Advogado</h3>
+        <p>Defende direitos e garante justiça na sociedade.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=800">
+      <div class="content">
+        <h3>Empresário</h3>
+        <p>Administra negócios e gera empregos.</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section">
+  <h2>Conclusão</h2>
+  <p>O mundo do trabalho está em constante transformação e exige preparação, estudo e adaptação. Conhecer as profissões e entender o funcionamento do mercado é essencial para fazer escolhas conscientes e construir um futuro profissional de sucesso.</p>
+
+  <p>Investir em educação e desenvolvimento pessoal é o caminho para se destacar e aproveitar as oportunidades que surgem ao longo da vida.</p>
+</div>
+
+<footer>
+  © 2026 - Projeto Escolar | Mundo do Trabalho
+</footer>
+
+<script>
+function compartilhar(){
+  if(navigator.share){
+    navigator.share({
+      title:'Conexão do Trabalho',
+      text:'Veja esse site sobre o mundo do trabalho!',
+      url:window.location.href
+    });
+  } else {
+    alert('Compartilhamento não suportado neste navegador');
+  }
+}
+</script>
+
+</body>
+</html>
